@@ -1,4 +1,6 @@
-﻿Console.WriteLine("Klasa punkt");
+﻿using System.Security.Cryptography;
+
+Console.WriteLine("Klasa punkt");
 Punkt p1 = new Punkt(2, 3);
 p1.Wyswietl();
 p1.Przesun(1, 2);
@@ -33,3 +35,24 @@ Student st1 = new Student("Ola", 14, "Liceum nr 2");
 st1.DaneStudenta();
 st1.ZmienSzkole("Liceum nr 25");
 st1.DaneStudenta();
+
+Console.WriteLine("\nKlasa Figura");
+Figura f1 = new Figura(1);
+Figura f2 = new Figura(4, 5);
+Figura f3 = new Figura(3, 4, 5);
+Figura f4 = new Figura(f3);
+Figura f5 = f3;
+f3.Parametr1 = 1;
+Console.WriteLine(f1.ObliczObwod());
+Console.WriteLine(f2.ObliczObwod());
+Console.WriteLine(f3.ObliczObwod());
+Console.WriteLine(f4.ObliczObwod());
+Console.WriteLine(f5.ObliczObwod());
+
+Console.WriteLine("\nKlasa Samochód");
+Samochod samochod = new Samochod("Toyota", 90, 40);
+samochod.Jedz(450);
+samochod.Tankuj(25);
+samochod.Jedz(300);
+samochod.Jedz(250);
+Console.ReadLine();
